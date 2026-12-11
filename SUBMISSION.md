@@ -1,7 +1,7 @@
 # Submission — Talha Nisar, Full Stack Product Engineer
 
 - **Live URL:** https://ajaia-doc-editor-livid.vercel.app
-- **Walkthrough video:** _TODO — paste Loom/video link here_
+- **Walkthrough video:** https://muse.ai/files/1375427395653422/1169370998832077/unes83fym0440z6bhmutb0y4/walkthrough-demo.mp4 (silent captioned demo; link expires 13 Dec 2026)
 - **Source:** this repository / zip
 
 ## What was built
