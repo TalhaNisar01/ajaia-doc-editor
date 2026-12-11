@@ -1,6 +1,6 @@
 # Submission — Talha Nisar, Full Stack Product Engineer
 
-- **Live URL:** _TODO — paste deployed URL here_
+- **Live URL:** https://ajaia-doc-editor-livid.vercel.app
 - **Walkthrough video:** _TODO — paste Loom/video link here_
 - **Source:** this repository / zip
 
